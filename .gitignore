@@ -1,0 +1,19 @@
+# Dependencies & build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Raw & large processed data files (>45MB / >100MB GitHub limit)
+online+retail+ii.zip
+data/raw/
+data/processed/retail_cleaned.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE / OS
+.DS_Store
+Thumbs.db

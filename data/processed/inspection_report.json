@@ -1,0 +1,205 @@
+{
+  "file": "data\\raw\\online_retail_II.xlsx",
+  "sheet_names": [
+    "Year 2009-2010",
+    "Year 2010-2011"
+  ],
+  "sheets": {
+    "Year 2009-2010": {
+      "rows": 525461,
+      "columns": [
+        "Invoice",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "Price",
+        "Customer ID",
+        "Country"
+      ],
+      "dtypes": {
+        "Invoice": "object",
+        "StockCode": "object",
+        "Description": "object",
+        "Quantity": "int64",
+        "InvoiceDate": "datetime64[us]",
+        "Price": "float64",
+        "Customer ID": "float64",
+        "Country": "str"
+      },
+      "missing_values": {
+        "Invoice": 0,
+        "StockCode": 0,
+        "Description": 2928,
+        "Quantity": 0,
+        "InvoiceDate": 0,
+        "Price": 0,
+        "Customer ID": 107927,
+        "Country": 0
+      },
+      "exact_duplicates": 6865
+    },
+    "Year 2010-2011": {
+      "rows": 541910,
+      "columns": [
+        "Invoice",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "Price",
+        "Customer ID",
+        "Country"
+      ],
+      "dtypes": {
+        "Invoice": "object",
+        "StockCode": "object",
+        "Description": "object",
+        "Quantity": "int64",
+        "InvoiceDate": "datetime64[us]",
+        "Price": "float64",
+        "Customer ID": "float64",
+        "Country": "str"
+      },
+      "missing_values": {
+        "Invoice": 0,
+        "StockCode": 0,
+        "Description": 1454,
+        "Quantity": 0,
+        "InvoiceDate": 0,
+        "Price": 0,
+        "Customer ID": 135080,
+        "Country": 0
+      },
+      "exact_duplicates": 5268
+    }
+  },
+  "combined_rows": 1067371,
+  "combined_exact_duplicates": 34335,
+  "missing_values": {
+    "Invoice": 0,
+    "StockCode": 0,
+    "Description": 4382,
+    "Quantity": 0,
+    "InvoiceDate": 0,
+    "Price": 0,
+    "Customer ID": 243007,
+    "Country": 0
+  },
+  "date_range": {
+    "min": "2009-12-01 07:45:00",
+    "max": "2011-12-09 12:50:00",
+    "invalid_dates": 0
+  },
+  "quantity_stats": {
+    "non_numeric": 0,
+    "negative_count": 22950,
+    "zero_count": 0,
+    "positive_count": 1044421,
+    "min": -80995.0,
+    "max": 80995.0
+  },
+  "price_stats": {
+    "non_numeric": 0,
+    "negative_count": 5,
+    "zero_count": 6202,
+    "zero_or_negative_count": 6207,
+    "min": -53594.36,
+    "max": 38970.0
+  },
+  "cancellation_analysis": {
+    "cancelled_invoice_rows": 19494,
+    "unique_cancelled_invoices": 8292,
+    "cancelled_and_negative_qty": 19493,
+    "cancelled_and_positive_qty": 1,
+    "not_cancelled_and_negative_qty": 3457,
+    "non_cancel_neg_qty_samples": [
+      {
+        "Invoice": 489464,
+        "StockCode": 21733,
+        "Description": "85123a mixed",
+        "Quantity": -96,
+        "Price": 0.0,
+        "Customer ID": NaN
+      },
+      {
+        "Invoice": 489463,
+        "StockCode": 71477,
+        "Description": "short",
+        "Quantity": -240,
+        "Price": 0.0,
+        "Customer ID": NaN
+      },
+      {
+        "Invoice": 489467,
+        "StockCode": "85123A",
+        "Description": "21733 mixed",
+        "Quantity": -192,
+        "Price": 0.0,
+        "Customer ID": NaN
+      },
+      {
+        "Invoice": 489521,
+        "StockCode": 21646,
+        "Description": NaN,
+        "Quantity": -50,
+        "Price": 0.0,
+        "Customer ID": NaN
+      },
+      {
+        "Invoice": 489655,
+        "StockCode": 20683,
+        "Description": NaN,
+        "Quantity": -44,
+        "Price": 0.0,
+        "Customer ID": NaN
+      },
+      {
+        "Invoice": 489660,
+        "StockCode": 35956,
+        "Description": "lost",
+        "Quantity": -1043,
+        "Price": 0.0,
+        "Customer ID": NaN
+      },
+      {
+        "Invoice": 489663,
+        "StockCode": "35605A",
+        "Description": "damages",
+        "Quantity": -117,
+        "Price": 0.0,
+        "Customer ID": NaN
+      },
+      {
+        "Invoice": 489806,
+        "StockCode": 18010,
+        "Description": NaN,
+        "Quantity": -770,
+        "Price": 0.0,
+        "Customer ID": NaN
+      },
+      {
+        "Invoice": 489820,
+        "StockCode": 21133,
+        "Description": "invcd as 84879?",
+        "Quantity": -720,
+        "Price": 0.0,
+        "Customer ID": NaN
+      },
+      {
+        "Invoice": 489821,
+        "StockCode": "85049G",
+        "Description": NaN,
+        "Quantity": -240,
+        "Price": 0.0,
+        "Customer ID": NaN
+      }
+    ]
+  },
+  "unique_counts": {
+    "invoices": 53628,
+    "stock_codes": 5304,
+    "customers_non_null": 5942,
+    "countries": 43
+  }
+}

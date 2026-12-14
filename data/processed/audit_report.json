@@ -1,0 +1,240 @@
+{
+  "generated_at_utc": "2026-12-14T11:44:20.683365+00:00",
+  "total_tests": 29,
+  "passed": 29,
+  "failed": 0,
+  "tests": [
+    {
+      "test_name": "Sheet 2009-2010 row count",
+      "expected_value": 525461,
+      "actual_value": 525461,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "Sheet 2010-2011 row count",
+      "expected_value": 541910,
+      "actual_value": 541910,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "Combined raw row count",
+      "expected_value": 1067371,
+      "actual_value": 1067371,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "Exact duplicates removed",
+      "expected_value": 34335,
+      "actual_value": 34335,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "Final processed row count",
+      "expected_value": 1033036,
+      "actual_value": 1033036,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "Cancellation rows count",
+      "expected_value": 19104,
+      "actual_value": 19104,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "Cancelled unique invoices",
+      "expected_value": 8292,
+      "actual_value": 8292,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "Missing Customer IDs (deduplicated)",
+      "expected_value": 235151,
+      "actual_value": 235151,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "Missing Descriptions (deduplicated)",
+      "expected_value": 4275,
+      "actual_value": 4275,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "Unique countries",
+      "expected_value": 43,
+      "actual_value": 43,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "Unique products (StockCode)",
+      "expected_value": 5304,
+      "actual_value": 5304,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "KPI: Gross Sales Revenue",
+      "expected_value": 20476260.45,
+      "actual_value": 20476260.45,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "KPI: Returns & Cancellations Value",
+      "expected_value": 1462424.18,
+      "actual_value": 1462424.18,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "KPI: Net Sales Revenue",
+      "expected_value": 19013836.27,
+      "actual_value": 19013836.27,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "KPI: Valid Sales Orders",
+      "expected_value": 40077,
+      "actual_value": 40077,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "KPI: Total Units Sold",
+      "expected_value": 11205148,
+      "actual_value": 11205148,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "KPI: Net Units Sold",
+      "expected_value": 10728328,
+      "actual_value": 10728328,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "KPI: Unique Identified Sales Customers",
+      "expected_value": 5878,
+      "actual_value": 5878,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "KPI: Unique Identified Customers (All Rows)",
+      "expected_value": 5942,
+      "actual_value": 5942,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "Reconcile: Customer Count Difference (5,942 All vs 5,878 Sales)",
+      "expected_value": 64,
+      "actual_value": 64,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": "64 identified accounts have only Cancellation or Adjustment rows and zero valid Sale rows."
+    },
+    {
+      "test_name": "KPI: Average Order Value",
+      "expected_value": 474.43,
+      "actual_value": 474.43,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "Reconcile: Monthly Gross Sum vs KPI",
+      "expected_value": 20476260.45,
+      "actual_value": 20476260.44,
+      "difference": -0.01,
+      "status": "PASS",
+      "explanation": "Sum of 25 rounded monthly figures"
+    },
+    {
+      "test_name": "Reconcile: Monthly Net Sum vs KPI",
+      "expected_value": 19013836.27,
+      "actual_value": 19013836.26,
+      "difference": -0.01,
+      "status": "PASS",
+      "explanation": "Sum of 25 rounded monthly figures"
+    },
+    {
+      "test_name": "Reconcile: Country Net Sum vs KPI",
+      "expected_value": 19013836.27,
+      "actual_value": 19013836.27,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": "Sum of 43 rounded country figures"
+    },
+    {
+      "test_name": "Reconcile: Weekday Net Sum vs KPI",
+      "expected_value": 19013836.27,
+      "actual_value": 19013836.26,
+      "difference": -0.01,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "Reconcile: Customer Spend Tier Count vs All Identified Customers",
+      "expected_value": 5942,
+      "actual_value": 5942,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "Reconcile: Filter Cube Sale Revenue vs KPI",
+      "expected_value": 20476260.45,
+      "actual_value": 20476260.43,
+      "difference": -0.02,
+      "status": "PASS",
+      "explanation": "Sum of 2-decimal rounded cube cells"
+    },
+    {
+      "test_name": "Reconcile: Filter Cube Sale Orders vs KPI",
+      "expected_value": 40077,
+      "actual_value": 40077,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": ""
+    },
+    {
+      "test_name": "Edge Case: Cancelled invoice rows with positive quantity",
+      "expected_value": 1,
+      "actual_value": 1,
+      "difference": 0.0,
+      "status": "PASS",
+      "explanation": "1 cancelled invoice row has positive quantity (+373.57), documented in returns_breakdown."
+    }
+  ]
+}

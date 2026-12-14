@@ -1,0 +1,65 @@
+{
+  "generated_at_utc": "2026-12-14T09:58:53.396841+00:00",
+  "source_file": "data\\raw\\online_retail_II.xlsx",
+  "sheets": {
+    "Year 2009-2010": {
+      "original_rows": 525461,
+      "within_sheet_exact_duplicates": 6865
+    },
+    "Year 2010-2011": {
+      "original_rows": 541910,
+      "within_sheet_exact_duplicates": 5268
+    }
+  },
+  "total_combined_rows": 1067371,
+  "duplicate_count_total": 34335,
+  "duplicate_breakdown": {
+    "within_sheet_exact_duplicates": 12133,
+    "cross_sheet_overlap_duplicates": 22202
+  },
+  "deduplication_policy": "Exact duplicate rows across the combined workbook were removed using pandas.DataFrame.drop_duplicates(). This eliminates both the 9-day overlap between 'Year 2009-2010' and 'Year 2010-2011' (Dec 1-9, 2010) and exact duplicate line items, while preserving distinct transactions.",
+  "final_processed_rows": 1033036,
+  "missing_values_before_dedup": {
+    "invoice": 0,
+    "stock_code": 0,
+    "description": 4382,
+    "quantity": 0,
+    "invoice_date": 0,
+    "price": 0,
+    "customer_id": 243007,
+    "country": 0
+  },
+  "missing_values_after_dedup": {
+    "invoice": 0,
+    "stock_code": 0,
+    "description": 4275,
+    "quantity": 0,
+    "invoice_date": 0,
+    "price": 0,
+    "customer_id": 235151,
+    "country": 0
+  },
+  "invalid_prices_count": 6019,
+  "price_breakdown": {
+    "zero_price_rows": 6014,
+    "negative_price_rows": 5
+  },
+  "negative_quantities_count": 22496,
+  "cancelled_invoice_count": 8292,
+  "cancelled_transaction_rows": 19104,
+  "return_transaction_count": 19103,
+  "non_cancelled_negative_qty_rows": 3393,
+  "invoice_type_counts": {
+    "Sale": 1007913,
+    "Cancellation": 19104,
+    "Adjustment / Zero-Price": 6019
+  },
+  "date_range": {
+    "min": "2009-12-01 07:45:00",
+    "max": "2011-12-09 12:50:00"
+  },
+  "unique_products": 5304,
+  "unique_customers": 5942,
+  "unique_countries": 43,
+  "unique_invoices": 53628
+}
